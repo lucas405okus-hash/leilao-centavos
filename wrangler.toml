@@ -10,15 +10,8 @@ class_name = "AuctionRoom"
 tag = "v1"
 new_sqlite_classes = ["AuctionRoom"]
 
-[[d1_databases]]
-binding = "DB"
-database_name = "leilao-centavos"
-database_id = "PREENCHER_APOS_CRIAR_O_D1"
-
-# Criar bucket R2 e adicionar binding quando a conta Cloudflare estiver conectada.
-# [r2_buckets]
-# binding = "PRODUCT_IMAGES"
-# bucket_name = "leilao-centavos-produtos"
+# D1 ainda precisa ser criado na conta Cloudflare.
+# O binding será adicionado novamente após obter o database_id.
 
 [assets]
 directory = "./public"
