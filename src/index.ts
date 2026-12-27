@@ -2,7 +2,8 @@ export interface Env {
   DB: D1Database;
   AUCTION_ROOMS: DurableObjectNamespace<AuctionRoom>;
   ADMIN_BOOTSTRAP_KEY: string;
-  SESSION_SECRET: string;\n  ASSETS: Fetcher;
+  SESSION_SECRET: string;
+  ASSETS: Fetcher;
 }
 type User = { id: string; email: string; role: "admin" | "participant" };
 type AuctionState = {
