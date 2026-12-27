@@ -2,7 +2,7 @@ export interface Env {
   DB: D1Database;
   AUCTION_ROOMS: DurableObjectNamespace<AuctionRoom>;
   ADMIN_BOOTSTRAP_KEY: string;
-  SESSION_SECRET: string;
+  SESSION_SECRET: string;\n  ASSETS: Fetcher;
 }
 type User = { id: string; email: string; role: "admin" | "participant" };
 type AuctionState = {
@@ -173,7 +173,7 @@ export default {
       const id=env.AUCTION_ROOMS.idFromName(roomMatch[1]);
       return env.AUCTION_ROOMS.get(id).fetch("https://room/state");
     }
-    return json({error:"Not found"},404);
+    return env.ASSETS.fetch(request);
   }
 };
 
