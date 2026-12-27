@@ -19,3 +19,7 @@ database_id = "PREENCHER_APOS_CRIAR_O_D1"
 # [r2_buckets]
 # binding = "PRODUCT_IMAGES"
 # bucket_name = "leilao-centavos-produtos"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
