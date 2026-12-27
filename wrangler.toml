@@ -1,0 +1,21 @@
+name = "leilao-centavos"
+main = "src/index.ts"
+compatibility_date = "2026-12-27"
+
+[[durable_objects.bindings]]
+name = "AUCTION_ROOMS"
+class_name = "AuctionRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["AuctionRoom"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "leilao-centavos"
+database_id = "PREENCHER_APOS_CRIAR_O_D1"
+
+# Criar bucket R2 e adicionar binding quando a conta Cloudflare estiver conectada.
+# [r2_buckets]
+# binding = "PRODUCT_IMAGES"
+# bucket_name = "leilao-centavos-produtos"
